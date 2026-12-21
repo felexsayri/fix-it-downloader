@@ -1,0 +1,9 @@
+node_modules/
+dist/
+Output/
+
+# Third-party binaries (too large for git; see README)
+downloader/ffmpeg-7.1/
+downloader/yt-dlp/
+downloader/*.exe
+downloader/*.old

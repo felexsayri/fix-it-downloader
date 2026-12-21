@@ -1,0 +1,44 @@
+{
+  "name": "fix-it-downloader",
+  "version": "3.0.0",
+  "description": "An enhanced YouTube downloader built with Electron and web technologies.",
+  "author": "Felex Vergara Sayri",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "dist": "electron-builder --win"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "electron": "^29.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.yourname.yt-web-downloader",
+    "productName": "Fix-IT Downloader",
+    "icon": "icon.ico",
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer.js",
+      "index.html",
+      "public/**/*",
+      "downloader/**/*",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "downloader/**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    }
+  }
+}
